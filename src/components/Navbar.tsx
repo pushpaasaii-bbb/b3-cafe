@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import logo from '../assets/logo.svg'
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false)
@@ -24,19 +25,9 @@ const Navbar = () => {
     }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          <div className="shrink-0">
-            <a href="#home" className="flex flex-col items-start gap-0">
-              <span className="text-[#C89B3C] font-black text-2xl uppercase tracking-[0.28em]"
-                style={{fontFamily: 'Playfair Display, serif', letterSpacing: '0.18em'}}>
-                B3
-              </span>
-              <span className="text-[#F8F5F0] text-[10px] uppercase tracking-[0.45em]"
-                style={{fontFamily: 'Playfair Display, serif'}}>
-                Café
-              </span>
-              <span className="text-[#F8F5F0]/60 text-[10px] uppercase tracking-[0.45em] mt-1">
-                Brew · Bite · Belong
-              </span>
+          <div className="shrink-0 rounded-3xl border border-[#C89B3C]/20 bg-[#090909]/85 px-4 py-3 shadow-[0_24px_80px_-55px_rgba(200,158,88,0.8)] backdrop-blur-xl">
+            <a href="#home" className="block">
+              <img src={logo} alt="B3 Cafe logo" className="h-20 w-auto max-w-[280px] object-contain" />
             </a>
           </div>
 

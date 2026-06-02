@@ -1,0 +1,37 @@
+<svg width="340" height="140" viewBox="0 0 340 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="borderGradient" x1="0" y1="0" x2="340" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d4b56e" />
+      <stop offset="1" stop-color="#8d6a30" />
+    </linearGradient>
+    <radialGradient id="backgroundGlow" cx="0.5" cy="0.4" r="0.6" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#f9f3e8" />
+      <stop offset="1" stop-color="#f2e4cc" />
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="170" cy="70" rx="166" ry="70" fill="#4f321c" />
+  <ellipse cx="170" cy="70" rx="156" ry="62" fill="url(#borderGradient)" opacity="0.3" />
+  <ellipse cx="170" cy="70" rx="145" ry="54" fill="#f8f0e0" />
+  <ellipse cx="170" cy="65" rx="132" ry="44" fill="url(#backgroundGlow)" />
+  <ellipse cx="170" cy="65" rx="132" ry="44" fill="white" opacity="0.95" />
+
+  <ellipse cx="170" cy="70" rx="142" ry="50" fill="none" stroke="#cfb078" stroke-width="4" />
+  <path d="M26 72C26 54 56 40 82 40H118C146 40 176 54 176 72C176 90 146 104 118 104H82C56 104 26 90 26 72Z" fill="none" stroke="#c39c4f" stroke-width="3" opacity="0.35" />
+
+  <text x="32" y="54" fill="#b57f2a" font-family="'Playfair Display', serif" font-size="46" font-weight="900">B3</text>
+  <text x="32" y="90" fill="#222019" font-family="'Playfair Display', serif" font-size="26" letter-spacing="0.1em">Café</text>
+  <text x="32" y="112" fill="#5d4a37" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="0.16em" text-transform="uppercase">Brew · Bite · Belong</text>
+
+  <g transform="translate(204 25)">
+    <ellipse cx="64" cy="46" rx="54" ry="44" fill="#f5d2a5" stroke="#8f602a" stroke-width="4" />
+    <ellipse cx="64" cy="38" rx="52" ry="24" fill="#fed9a3" />
+    <rect x="30" y="44" width="68" height="16" rx="8" fill="#9c6130" />
+    <rect x="32" y="52" width="64" height="12" rx="6" fill="#d9a85b" />
+    <path d="M28 48C28 44 30 42 34 42H92C96 42 98 44 98 48V52H28V48Z" fill="#8b4e23" opacity="0.9" />
+    <path d="M35 30C40 26 50 24 60 28C70 32 75 38 74 46C72 54 65 56 57 54C50 52 45 48 43 42C42 38 36 34 35 30Z" fill="#ffffff" />
+    <ellipse cx="63" cy="25" rx="20" ry="8" fill="#fff" opacity="0.95" />
+    <path d="M48 17C50 14 54 12 59 12C66 12 71 16 71 20C71 24 68 28 63 30C58 32 52 32 48 30C45 28 43 24 48 17Z" fill="#f4e7cf" />
+    <path d="M56 32C58 35 62 36 66 33" stroke="#ba9c78" stroke-width="2" stroke-linecap="round" />
+  </g>
+</svg>
