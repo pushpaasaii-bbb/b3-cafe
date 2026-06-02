@@ -1,0 +1,1 @@
+require('fs').writeFileSync('src/components/FloatingButtons.tsx', 'function FloatingButtons(){return(<div></div>)}export default FloatingButtons', 'utf8')
