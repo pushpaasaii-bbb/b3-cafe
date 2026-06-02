@@ -14,7 +14,7 @@ const WhyUs = () => {
 
         <div className="text-center mb-16">
           <span className="text-[#C89B3C] text-xs tracking-[0.45em] uppercase">Why Choose Us</span>
-          <h2 className="text-4xl md:text-5xl font-bold text-[#F8F5F0] mt-2 tracking-wide"
+          <h2 className="text-4xl md:text-5xl font-bold text-[#F8F5F0] mt-2 tracking-[0.1em]"
             style={{fontFamily: 'Playfair Display, serif'}}>
             The B3 Experience
           </h2>
@@ -27,9 +27,9 @@ const WhyUs = () => {
             <div key={f.title}
               className="bg-[#0B0B0B] border border-[#C89B3C]/20 rounded-3xl p-6 hover:border-[#C89B3C]/60 transition-all duration-300 group shadow-[0_30px_80px_-50px_rgba(200,158,88,0.45)]">
               <div className="text-4xl mb-4">{f.icon}</div>
-              <h3 className="text-[#C89B3C] font-bold text-lg mb-2 tracking-wide"
+              <h3 className="text-[#C89B3C] font-bold text-lg mb-2 tracking-[0.08em]"
                 style={{fontFamily: 'Playfair Display, serif'}}>{f.title}</h3>
-              <p className="text-[#F8F5F0]/60 text-sm leading-relaxed tracking-normal">{f.desc}</p>
+              <p className="text-[#F8F5F0]/60 text-sm leading-relaxed tracking-[0.04em]">{f.desc}</p>
             </div>
           ))}
         </div>

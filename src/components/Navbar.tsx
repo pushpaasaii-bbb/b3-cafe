@@ -43,12 +43,12 @@ const Navbar = () => {
           <div className="hidden md:flex items-center space-x-8">
             {navLinks.map(link => (
               <a key={link.name} href={link.href}
-                className="text-[#F8F5F0] hover:text-[#C89B3C] transition-colors duration-200 text-sm font-medium tracking-widest leading-relaxed">
+                className="text-[#F8F5F0] hover:text-[#C89B3C] transition-colors duration-200 text-sm font-medium tracking-[0.2em] leading-relaxed">
                 {link.name}
               </a>
             ))}
             <a href="#reservation"
-              className="bg-[#C89B3C] text-[#111111] px-5 py-2 rounded-full text-sm font-semibold hover:bg-[#b8863c] transition-colors duration-200 shadow-[0_15px_35px_-25px_rgba(200,158,88,0.9)] tracking-wider">
+              className="bg-[#C89B3C] text-[#111111] px-5 py-2 rounded-full text-sm font-semibold hover:bg-[#b8863c] transition-colors duration-200 shadow-[0_15px_35px_-25px_rgba(200,158,88,0.9)] tracking-[0.15em]">
               Reserve Table
             </a>
           </div>
@@ -66,12 +66,12 @@ const Navbar = () => {
             {navLinks.map(link => (
               <a key={link.name} href={link.href}
                 onClick={() => setIsOpen(false)}
-                className="block text-[#F8F5F0] hover:text-[#C89B3C] py-3 text-sm font-medium border-b border-white/5 last:border-none tracking-widest leading-relaxed">
+                className="block text-[#F8F5F0] hover:text-[#C89B3C] py-3 text-sm font-medium border-b border-white/5 last:border-none tracking-[0.2em] leading-relaxed">
                 {link.name}
               </a>
             ))}
             <a href="#reservation" onClick={() => setIsOpen(false)}
-              className="mt-4 block bg-[#C89B3C] text-[#111111] px-4 py-3 rounded-full text-sm font-semibold text-center hover:bg-[#b8863c] transition-colors duration-200 tracking-wider">
+              className="mt-4 block bg-[#C89B3C] text-[#111111] px-4 py-3 rounded-full text-sm font-semibold text-center hover:bg-[#b8863c] transition-colors duration-200 tracking-[0.15em]">
               Reserve Table
             </a>
           </div>

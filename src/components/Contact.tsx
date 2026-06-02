@@ -5,7 +5,7 @@ const Contact = () => {
 
         <div className="text-center mb-16">
           <span className="text-[#C89B3C] text-xs tracking-[0.45em] uppercase">Find Us</span>
-          <h2 className="text-4xl md:text-5xl font-bold text-[#F8F5F0] mt-2 tracking-wide"
+          <h2 className="text-4xl md:text-5xl font-bold text-[#F8F5F0] mt-2 tracking-[0.1em]"
             style={{fontFamily: 'Playfair Display, serif'}}>Contact Us</h2>
           <div className="w-16 h-0.5 bg-[#C89B3C] mx-auto mt-4"></div>
         </div>
@@ -19,12 +19,12 @@ const Contact = () => {
             <div className="bg-[#1A1A1A] border border-[#C89B3C]/20 rounded-xl p-5 flex items-start gap-4">
               <span className="text-2xl">📞</span>
               <div>
-              <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-widest mb-1">Phone</h3>
+              <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-[0.18em] mb-1">Phone</h3>
               <a href="tel:+919440701730"
-                className="text-[#F8F5F0] font-medium hover:text-[#C89B3C] transition-colors tracking-normal leading-relaxed">
+                className="text-[#F8F5F0] font-medium hover:text-[#C89B3C] transition-colors tracking-[0.04em] leading-relaxed">
                 +91 94407 01730
               </a>
-              <p className="text-[#F8F5F0]/40 text-xs mt-1 tracking-normal leading-relaxed">Tap to call directly</p>
+              <p className="text-[#F8F5F0]/40 text-xs mt-1 tracking-[0.04em] leading-relaxed">Tap to call directly</p>
               </div>
             </div>
 
@@ -32,12 +32,12 @@ const Contact = () => {
             <div className="bg-[#1A1A1A] border border-[#C89B3C]/20 rounded-xl p-5 flex items-start gap-4">
               <span className="text-2xl">💬</span>
               <div>
-              <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-widest mb-1">WhatsApp</h3>
+              <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-[0.18em] mb-1">WhatsApp</h3>
               <a href="https://wa.me/919440701730" target="_blank" rel="noopener noreferrer"
-                className="text-[#F8F5F0] font-medium hover:text-[#C89B3C] transition-colors tracking-normal leading-relaxed">
+                className="text-[#F8F5F0] font-medium hover:text-[#C89B3C] transition-colors tracking-[0.04em] leading-relaxed">
                 +91 94407 01730
               </a>
-              <p className="text-[#F8F5F0]/40 text-xs mt-1 tracking-normal leading-relaxed">Chat with us anytime</p>
+              <p className="text-[#F8F5F0]/40 text-xs mt-1 tracking-[0.04em] leading-relaxed">Chat with us anytime</p>
               </div>
             </div>
 
@@ -45,20 +45,20 @@ const Contact = () => {
             <div className="bg-[#0B0B0B] border border-[#C89B3C]/20 rounded-3xl p-6 flex items-start gap-4 shadow-[0_25px_70px_-45px_rgba(200,158,88,0.5)]">
               <span className="text-2xl">📧</span>
               <div>
-                <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-widest mb-1">Email</h3>
+                <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-[0.18em] mb-1">Email</h3>
                 <a href="mailto:custcare.b3@gmail.com"
-                  className="text-[#F8F5F0] font-medium hover:text-[#C89B3C] transition-colors tracking-normal leading-relaxed">
+                  className="text-[#F8F5F0] font-medium hover:text-[#C89B3C] transition-colors tracking-[0.04em] leading-relaxed">
                   custcare.b3@gmail.com
                 </a>
-                <p className="text-[#F8F5F0]/40 text-xs mt-1 tracking-normal leading-relaxed">We reply within 24 hours</p>
+                <p className="text-[#F8F5F0]/40 text-xs mt-1 tracking-[0.04em] leading-relaxed">We reply within 24 hours</p>
               </div>
             </div>
 
             <div className="bg-[#0B0B0B] border border-[#C89B3C]/20 rounded-3xl p-6 flex items-start gap-4 shadow-[0_25px_70px_-45px_rgba(200,158,88,0.5)]">
               <span className="text-2xl">📍</span>
               <div>
-                <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-widest mb-1">Address</h3>
-                <p className="text-[#F8F5F0] font-medium text-sm tracking-normal leading-relaxed">
+                <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-[0.18em] mb-1">Address</h3>
+                <p className="text-[#F8F5F0] font-medium text-sm tracking-[0.04em] leading-relaxed">
                   60/18/5/4, Metropolitan Hotel Rd,<br />
                   SBI Colony 1, Siddhartha Nagar,<br />
                   Vijayawada, AP 520010
@@ -70,12 +70,12 @@ const Contact = () => {
             <div className="bg-[#1A1A1A] border border-[#C89B3C]/20 rounded-xl p-5 flex items-start gap-4">
               <span className="text-2xl">🕐</span>
               <div>
-                <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-widest mb-2">Opening Hours</h3>
-                <div className="flex justify-between text-sm mb-1 tracking-normal leading-relaxed">
+                <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-[0.18em] mb-2">Opening Hours</h3>
+                <div className="flex justify-between text-sm mb-1 tracking-[0.04em] leading-relaxed">
                   <span className="text-[#F8F5F0]/60">Monday – Saturday</span>
                   <span className="text-[#F8F5F0]">11AM – 10:30PM</span>
                 </div>
-                <div className="flex justify-between text-sm tracking-normal leading-relaxed">
+                <div className="flex justify-between text-sm tracking-[0.04em] leading-relaxed">
                   <span className="text-[#F8F5F0]/60">Sunday</span>
                   <span className="text-[#F8F5F0]">2PM – 10:30PM</span>
                 </div>
@@ -86,8 +86,8 @@ const Contact = () => {
               className="rounded-3xl border border-[#C89B3C]/20 bg-[#0B0B0B] p-5 flex items-center gap-4 hover:border-[#C89B3C]/40 hover:bg-[#111111] transition-all duration-200 shadow-[0_25px_70px_-45px_rgba(200,158,88,0.55)]">
               <span className="text-2xl">📸</span>
               <div>
-                <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-widest mb-1">Instagram</h3>
-                <p className="text-[#F8F5F0] font-medium tracking-normal leading-relaxed">@b3cafe_vja</p>
+                <h3 className="text-[#C89B3C] font-semibold text-sm uppercase tracking-[0.18em] mb-1">Instagram</h3>
+                <p className="text-[#F8F5F0] font-medium tracking-[0.04em] leading-relaxed">@b3cafe_vja</p>
               </div>
             </a>
           </div>

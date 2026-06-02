@@ -116,10 +116,10 @@ const Menu = () => {
 
         <div className="max-w-3xl mx-auto text-center mb-14">
           <span className="text-[#C89B3C] text-xs tracking-[0.45em] uppercase">Fine Casual Dining</span>
-          <h2 className="mt-4 text-4xl md:text-5xl font-bold text-[#F8F5F0] tracking-wide" style={{fontFamily: 'Playfair Display, serif'}}>
+          <h2 className="mt-4 text-4xl md:text-5xl font-bold text-[#F8F5F0] tracking-[0.1em]" style={{fontFamily: 'Playfair Display, serif'}}>
             Premium Menu Selection
           </h2>
-          <p className="mt-4 text-[#F8F5F0]/60 text-base md:text-lg leading-relaxed tracking-normal mb-6">
+          <p className="mt-4 text-[#F8F5F0]/60 text-base md:text-lg leading-relaxed tracking-[0.05em] mb-6">
             Curated dishes, bold flavors, and elevated presentation crafted for memorable evenings.
           </p>
         </div>
@@ -128,7 +128,7 @@ const Menu = () => {
         <div className="flex flex-wrap justify-center gap-3 mb-12">
           {categories.map(cat => (
             <button key={cat} onClick={() => setActiveCategory(cat)}
-              className={`px-5 py-3 rounded-full text-sm font-semibold tracking-wider transition-all duration-200 ${
+              className={`px-5 py-3 rounded-full text-sm font-semibold tracking-[0.12em] transition-all duration-200 ${
                 activeCategory === cat
                   ? 'bg-linear-to-r from-[#d9b75b] to-[#c89b3c] text-[#111111] shadow-[0_15px_45px_-30px_rgba(200,158,88,0.7)]'
                   : 'border border-[#C89B3C]/30 text-[#F8F5F0]/70 hover:border-[#C89B3C]/50 hover:text-[#F8F5F0] hover:bg-[#0B0B0B]/90'
@@ -146,7 +146,7 @@ const Menu = () => {
                 <div className="absolute inset-0 bg-linear-to-r from-[#C89B3C]/10 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
                 <div className="relative flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                   <div>
-                    <div className="flex items-center gap-3 tracking-normal">
+                    <div className="flex items-center gap-3 tracking-[0.04em]">
                       <span className={`w-3 h-3 rounded-full border-2 ${
                         item.veg ? 'border-emerald-400 bg-emerald-400' : 'border-rose-400 bg-rose-400'
                       }`} />

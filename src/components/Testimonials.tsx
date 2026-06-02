@@ -14,7 +14,7 @@ const Testimonials = () => {
 
         <div className="text-center mb-16">
           <span className="text-[#C89B3C] text-xs tracking-[0.45em] uppercase">Customer Love</span>
-          <h2 className="text-4xl md:text-5xl font-bold text-[#F8F5F0] mt-2 tracking-wide"
+          <h2 className="text-4xl md:text-5xl font-bold text-[#F8F5F0] mt-2 tracking-[0.1em]"
             style={{fontFamily: 'Playfair Display, serif'}}>What People Say</h2>
           <div className="w-16 h-0.5 bg-[#C89B3C] mx-auto mt-4"></div>
         </div>
@@ -29,14 +29,14 @@ const Testimonials = () => {
                   <span key={i} className="text-[#C89B3C] text-sm">★</span>
                 ))}
               </div>
-              <p className="text-[#F8F5F0]/70 text-sm leading-relaxed mb-4 tracking-normal">"{review.text}"</p>
+              <p className="text-[#F8F5F0]/70 text-sm leading-relaxed mb-4 tracking-[0.04em]">"{review.text}"</p>
               <div className="flex items-center gap-3">
                 <div className="w-9 h-9 rounded-full bg-[#C89B3C]/20 flex items-center justify-center text-[#C89B3C] font-bold text-sm">
                   {review.name.charAt(0)}
                 </div>
                 <div>
-                  <p className="text-[#F8F5F0] font-semibold text-sm tracking-wider">{review.name}</p>
-                  <p className="text-[#F8F5F0]/40 text-xs tracking-normal leading-relaxed">{review.location}</p>
+                  <p className="text-[#F8F5F0] font-semibold text-sm tracking-[0.08em]">{review.name}</p>
+                  <p className="text-[#F8F5F0]/40 text-xs tracking-[0.04em] leading-relaxed">{review.location}</p>
                 </div>
               </div>
             </div>

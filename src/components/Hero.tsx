@@ -22,42 +22,42 @@ const Hero = () => {
           <p className="text-[#C89B3C]/90 text-sm uppercase tracking-[0.6em] font-semibold mb-4">
             A premium destination for modern gourmands
           </p>
-          <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black text-[#F8F5F0] leading-snug sm:leading-tight tracking-wide" style={{ fontFamily: 'Playfair Display, serif' }}>
+          <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black text-[#F8F5F0] leading-snug sm:leading-tight tracking-[0.12em]" style={{ fontFamily: 'Playfair Display, serif' }}>
             A refined café experience
             <span className="block text-[#C89B3C] mt-4">crafted for modern gourmands</span>
           </h1>
         </div>
 
-        <p className="mx-auto max-w-3xl text-[#F8F5F0]/70 text-base md:text-lg leading-relaxed mb-12">
+        <p className="mx-auto max-w-3xl text-[#F8F5F0]/70 text-base md:text-lg leading-relaxed mb-12 tracking-[0.05em]">
           Discover a premium menu of signature burgers, elegant mocktails, and luxurious café moments in Vijayawada.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
           <a
             href="#menu"
-            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#d9b75b] to-[#c89b3c] px-12 py-3 text-sm font-semibold uppercase tracking-wider text-[#111111] shadow-[0_20px_80px_-40px_rgba(200,158,88,0.75)] transition-all duration-200 hover:brightness-110"
+            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#d9b75b] to-[#c89b3c] px-12 py-3 text-sm font-semibold uppercase tracking-[0.15em] text-[#111111] shadow-[0_20px_80px_-40px_rgba(200,158,88,0.75)] transition-all duration-200 hover:brightness-110"
           >
             Explore Menu
           </a>
           <a
             href="#reservation"
-            className="inline-flex items-center justify-center rounded-full border border-[#C89B3C]/30 bg-[#0D0D0D]/90 px-12 py-3 text-sm font-semibold uppercase tracking-wider text-[#F8F5F0] transition-all duration-200 hover:bg-[#C89B3C]/10"
+            className="inline-flex items-center justify-center rounded-full border border-[#C89B3C]/30 bg-[#0D0D0D]/90 px-12 py-3 text-sm font-semibold uppercase tracking-[0.15em] text-[#F8F5F0] transition-all duration-200 hover:bg-[#C89B3C]/10"
           >
             Reserve Table
           </a>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-[#F8F5F0]/75">
-          <div className="rounded-full border border-[#C89B3C]/15 bg-[#0F0F0F]/95 px-4 py-3 tracking-wide leading-relaxed">
+          <div className="rounded-full border border-[#C89B3C]/15 bg-[#0F0F0F]/95 px-4 py-3 tracking-[0.08em] leading-relaxed">
             📍 Siddhartha Nagar, Vijayawada
           </div>
-          <div className="rounded-full border border-[#C89B3C]/15 bg-[#0F0F0F]/95 px-4 py-3 tracking-wide leading-relaxed">
+          <div className="rounded-full border border-[#C89B3C]/15 bg-[#0F0F0F]/95 px-4 py-3 tracking-[0.08em] leading-relaxed">
             🕐 Mon–Sat: 11AM–10:30PM
           </div>
-          <div className="rounded-full border border-[#C89B3C]/15 bg-[#0F0F0F]/95 px-4 py-3 tracking-wide leading-relaxed">
+          <div className="rounded-full border border-[#C89B3C]/15 bg-[#0F0F0F]/95 px-4 py-3 tracking-[0.08em] leading-relaxed">
             📶 Free WiFi on ₹250+
           </div>
-          <div className="rounded-full border border-[#C89B3C]/15 bg-[#0F0F0F]/95 px-4 py-3 tracking-wide leading-relaxed">
+          <div className="rounded-full border border-[#C89B3C]/15 bg-[#0F0F0F]/95 px-4 py-3 tracking-[0.08em] leading-relaxed">
             🛵 Swiggy & Zomato Delivery
           </div>
         </div>
