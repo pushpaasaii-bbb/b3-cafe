@@ -1,4 +1,4 @@
-import logo from '../assets/logo.svg'
+import logo from '../assets/logo.png'
 
 const Hero = () => {
   return (
@@ -17,7 +17,7 @@ const Hero = () => {
 
       <div className="relative z-10 px-6 sm:px-8 lg:px-0 max-w-4xl text-center">
         <div className="mx-auto mb-8 max-w-[240px] rounded-3xl border border-[#C89B3C]/20 bg-[#090909]/75 p-4 shadow-[0_20px_60px_-40px_rgba(200,158,88,0.35)]">
-          <img src={logo} alt="B3 Cafe logo" className="mx-auto h-16 w-auto object-contain" />
+          <img src={logo} alt="B3 Cafe logo" className="mx-auto h-40 w-auto object-contain" />
         </div>
         <div className="inline-flex items-center justify-center gap-2 rounded-full border border-[#C89B3C]/25 bg-[#090909]/90 px-5 py-2 text-[#C89B3C] text-xs uppercase tracking-[0.45em] shadow-[0_20px_80px_-65px_rgba(200,158,88,0.6)] mb-8">
           ✦ Luxury Café Lounge ✦

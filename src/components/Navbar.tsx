@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import logo from '../assets/logo.svg'
+import logo from '../assets/logo.png'
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false)
@@ -27,7 +27,7 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-16">
           <div className="shrink-0 rounded-3xl border border-[#C89B3C]/20 bg-[#090909]/85 px-4 py-3 shadow-[0_24px_80px_-55px_rgba(200,158,88,0.8)] backdrop-blur-xl">
             <a href="#home" className="block">
-              <img src={logo} alt="B3 Cafe logo" className="h-20 w-auto max-w-[280px] object-contain" />
+              <img src={logo} alt="B3 Cafe logo" className="h-24 w-auto max-w-[340px] object-contain" />
             </a>
           </div>
 
